@@ -1,0 +1,17 @@
+{
+  "name": "limpia-node-modules",
+  "version": "1.0.0",
+  "description": "Aplicación de consola para eliminar recursivamente carpetas node_modules",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node_modules",
+    "cleanup",
+    "console"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
